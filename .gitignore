@@ -1,0 +1,28 @@
+# Node.js dependencies
+node_modules/
+
+# Build files
+dist/
+
+# AWS credentials
+*accessKeys*
+.aws/
+credentials
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# VS Code
+.vscode/
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Generated tooling files
+.github/modernize/
